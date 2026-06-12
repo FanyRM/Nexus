@@ -1,3 +1,4 @@
 // index.js con errores intencionales
-let saludo = "Hola Mundo"
+var saludo = "Hola Mundo"
+var saludo = "otro valor"
 console.log(saludo)
